@@ -1,0 +1,9 @@
+*.deb
+*.exe
+*.dmg
+__pycache__/
+*.pyc
+*.pyo
+*.deb
+*.exe
+*.dmg
